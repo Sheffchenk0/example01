@@ -16,10 +16,11 @@ def issue(issued, cancelled, repaired, checked, paid):
     return repair_result(repaired, checked, paid)
 
 
-issued = int(input("Issued 0/1: "))
-cancelled = int(input("Cancelled 0/1: "))
-repaired = int(input("Repaired 0/1: "))
-checked = int(input("Checked 0/1: "))
-paid = int(input("Paid 0/1: "))
-result = issue(issued, cancelled, repaired, checked, paid)
-print(result)
+if __name__ == "__main__":
+    issued = int(input("Issued 0/1: "))
+    cancelled = int(input("Cancelled 0/1: "))
+    repaired = int(input("Repaired 0/1: "))
+    checked = int(input("Checked 0/1: "))
+    paid = int(input("Paid 0/1: "))
+    result = issue(issued, cancelled, repaired, checked, paid)
+    print(result)
